@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/chat-bot/static/css/main.18b72461.css",
+    "main.js": "/chat-bot/static/js/main.b87948d5.js",
+    "static/js/453.5e2112ed.chunk.js": "/chat-bot/static/js/453.5e2112ed.chunk.js",
+    "static/media/Bot-img.png": "/chat-bot/static/media/Bot-img.f456863b8d5afcdf476a.png",
+    "index.html": "/chat-bot/index.html",
+    "main.18b72461.css.map": "/chat-bot/static/css/main.18b72461.css.map",
+    "main.b87948d5.js.map": "/chat-bot/static/js/main.b87948d5.js.map",
+    "453.5e2112ed.chunk.js.map": "/chat-bot/static/js/453.5e2112ed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18b72461.css",
+    "static/js/main.b87948d5.js"
+  ]
+}
